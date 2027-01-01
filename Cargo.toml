@@ -3,7 +3,7 @@ name = "venus"
 version = "1.2.0"
 edition = "2024"
 description = "Venus: lightweight Rust rewrite of Umami web & product analytics"
-license = "MIT"
+license = "Apache-2.0"
 
 [dependencies]
 aes = "0.8"
