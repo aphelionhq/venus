@@ -13,7 +13,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/aphelionhq/venus?style=flat-square&logo=github)](https://github.com/aphelionhq/venus/stargazers)
 [![GitHub Release](https://img.shields.io/github/v/release/aphelionhq/venus?style=flat-square&logo=github)](https://github.com/aphelionhq/venus/releases/latest)
 [![CI](https://img.shields.io/github/actions/workflow/status/aphelionhq/venus/ci.yml?branch=develop&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/aphelionhq/venus/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-C89228?style=flat-square)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-C89228?style=flat-square)](LICENSE)
 
 </div>
 
@@ -233,4 +233,4 @@ MCP_ENABLED=1 SPA_CHECK=1 tools/smoke.sh                    # live Postgres + Ge
 
 ## License
 
-MIT (see [`LICENSE`](LICENSE)). Venus is derived from Umami (MIT, © Umami Software, Inc. — see [`LICENSE-UMAMI`](LICENSE-UMAMI)), retaining its PostgreSQL schema, tracker scripts, and API compatibility.
+Copyright 2026 Aphelion Cordova. Licensed under the [Apache License 2.0](LICENSE). Releases published before this change remain available under the MIT License. Venus is derived from Umami (MIT, © Umami Software, Inc. — see [`LICENSE-UMAMI`](LICENSE-UMAMI)), retaining its PostgreSQL schema, tracker scripts, and API compatibility.
