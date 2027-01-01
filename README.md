@@ -9,18 +9,18 @@
   Full Umami 3.5.1 PostgreSQL analytics parity in one ~8 MB Axum binary. Zero Node.js, zero Redis, zero ClickHouse, zero Kafka.
 </p>
 
-[![Last Commit](https://img.shields.io/github/last-commit/aphelion31/venus/develop?style=flat-square&logo=github)](https://github.com/aphelion31/venus/commits/develop)
-[![GitHub Stars](https://img.shields.io/github/stars/aphelion31/venus?style=flat-square&logo=github)](https://github.com/aphelion31/venus/stargazers)
-[![GitHub Release](https://img.shields.io/github/v/release/aphelion31/venus?style=flat-square&logo=github)](https://github.com/aphelion31/venus/releases/latest)
-[![CI](https://img.shields.io/github/actions/workflow/status/aphelion31/venus/ci.yml?branch=develop&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/aphelion31/venus/actions/workflows/ci.yml)
+[![Last Commit](https://img.shields.io/github/last-commit/aphelionhq/venus/develop?style=flat-square&logo=github)](https://github.com/aphelionhq/venus/commits/develop)
+[![GitHub Stars](https://img.shields.io/github/stars/aphelionhq/venus?style=flat-square&logo=github)](https://github.com/aphelionhq/venus/stargazers)
+[![GitHub Release](https://img.shields.io/github/v/release/aphelionhq/venus?style=flat-square&logo=github)](https://github.com/aphelionhq/venus/releases/latest)
+[![CI](https://img.shields.io/github/actions/workflow/status/aphelionhq/venus/ci.yml?branch=develop&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/aphelionhq/venus/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-C89228?style=flat-square)](LICENSE)
 
 </div>
 
 <div align="center">
 
-  <a href="https://github.com/aphelion31/venus/releases/download/readme-assets/venus-demo.mp4">
-    <img src="https://github.com/aphelion31/venus/releases/download/readme-assets/venus-demo.webp" alt="Venus showcase demonstration" width="900">
+  <a href="https://github.com/aphelionhq/venus/releases/download/readme-assets/venus-demo.mp4">
+    <img src="https://github.com/aphelionhq/venus/releases/download/readme-assets/venus-demo.webp" alt="Venus showcase demonstration" width="900">
   </a>
 
   <p><em>Venus 12-second overview (click for 1080p MP4)</em></p>
@@ -225,7 +225,7 @@ MCP_ENABLED=1 SPA_CHECK=1 tools/smoke.sh                    # live Postgres + Ge
 
 ## Star History
 
-<a href="https://github.com/aphelion31/venus/stargazers">
+<a href="https://github.com/aphelionhq/venus/stargazers">
   <img src="docs/images/star-history.svg" alt="Venus GitHub star history" width="760">
 </a>
 

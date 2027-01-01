@@ -43,7 +43,7 @@ Consequences: Existing Umami databases and active tokens/trackers migrate seamle
 ## ADR-006: Pure-Rust dependency stack and `VNS-NNN` workflow
 Status: accepted (2026-12-04)
 Context: Sibling repos (`saturn`, `pulsar`, `orbit`, `nova`, `polaris`) enforce `develop`/`master`, `<PREFIX>-NNN/<type>-<description>` branches, Conventional Commits without AI co-author lines, and CI gates (`fmt`, `clippy -D warnings`, `cargo test`, `tools/smoke.sh`).
-Decision: Use prefix `VNS-NNN`, target `aphelion31/venus` (`develop` default branch), replicate `.githooks/`, `scripts/`, `.github/workflows/`, `docs/`, and README conventions, and stop for user review at each wave checkpoint.
+Decision: Use prefix `VNS-NNN`, target `aphelionhq/venus` (`develop` default branch), replicate `.githooks/`, `scripts/`, `.github/workflows/`, `docs/`, and README conventions, and stop for user review at each wave checkpoint.
 Consequences: Consistent engineering workflow and CI verification across all waves.
 
 ## ADR-007: Logo-matched Copperplate Antique Gold UI Theme (`#C89228`)
